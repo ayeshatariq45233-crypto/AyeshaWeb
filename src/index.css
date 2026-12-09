@@ -1,0 +1,267 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-plum-velvet: #14061e;
+  --color-plum-deep: #1e0b2b;
+  --color-pearl-silk: #faf7f2;
+  --color-pearl-warm: #f3ede2;
+  --color-champagne: #dfbd80;
+  --color-bronze-gold: #8a6220;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #faf7f2;
+    color: #191022;
+    scroll-padding-top: 5.5rem;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #c89b4f;
+    outline-offset: 2px;
+  }
+}
+
+/* Deep Royal Plum-Velvet Couture Hero Canvas */
+.couture-hero-canvas {
+  background:
+    radial-gradient(ellipse 64% 48% at 72% 24%, rgba(223, 189, 128, 0.14), transparent 64%),
+    radial-gradient(ellipse 58% 52% at 14% 78%, rgba(109, 40, 146, 0.24), transparent 64%),
+    #14061e;
+}
+
+/* Sunlit Pearl-Silk Atelier Canvas */
+.pearl-canvas {
+  background:
+    radial-gradient(ellipse 65% 40% at 85% 12%, rgba(223, 189, 128, 0.14), transparent 62%),
+    #faf7f2;
+}
+
+/* Smoked Royal Plum Velvet Card */
+.atelier-card {
+  position: relative;
+  background: linear-gradient(
+    158deg,
+    rgba(30, 12, 43, 0.96) 0%,
+    rgba(16, 6, 25, 0.99) 100%
+  );
+  border: 1px solid rgba(223, 189, 128, 0.26);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 248, 232, 0.1),
+    0 24px 48px -26px rgba(15, 5, 24, 0.72);
+  transition:
+    border-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.atelier-card-interactive:hover {
+  border-color: rgba(223, 189, 128, 0.65);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 248, 232, 0.18),
+    0 28px 54px -22px rgba(15, 5, 24, 0.8),
+    0 0 28px -12px rgba(223, 189, 128, 0.25);
+  transform: translateY(-2px);
+}
+
+/* Warm Editorial Ivory Card on Sunlit Pearl Canvas */
+.ivory-card {
+  background: linear-gradient(180deg, #ffffff 0%, #fbf8f1 100%);
+  border: 1px solid rgba(138, 98, 32, 0.16);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.96),
+    0 18px 40px -24px rgba(25, 16, 34, 0.12);
+  transition:
+    border-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ivory-card:hover {
+  border-color: rgba(138, 98, 32, 0.44);
+  box-shadow: 0 24px 48px -20px rgba(138, 98, 32, 0.16);
+  transform: translateY(-2px);
+}
+
+/* Brushed Champagne-Gold Couture Primary Button */
+.btn-champagne-gold {
+  background: linear-gradient(135deg, #f6e8ce 0%, #dfbd80 54%, #c79e59 100%);
+  color: #14061e;
+  border: 1px solid rgba(255, 249, 236, 0.55);
+  box-shadow:
+    0 14px 30px -12px rgba(200, 155, 79, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.68);
+  transition:
+    transform 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-champagne-gold:hover {
+  filter: brightness(1.05);
+  box-shadow:
+    0 18px 36px -10px rgba(200, 155, 79, 0.58),
+    inset 0 1px 0 rgba(255, 255, 255, 0.78);
+  transform: translateY(-1px);
+}
+
+.btn-champagne-outline {
+  border: 1px solid rgba(223, 189, 128, 0.48);
+  background: rgba(25, 10, 38, 0.72);
+  color: #f6e8ce;
+  transition:
+    border-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-champagne-outline:hover {
+  border-color: rgba(223, 189, 128, 0.88);
+  background: rgba(38, 16, 56, 0.92);
+  transform: translateY(-1px);
+}
+
+/* Semantic aliases for dark/light modal surfaces */
+.violet-glass {
+  position: relative;
+  background: linear-gradient(
+    158deg,
+    rgba(30, 12, 43, 0.96) 0%,
+    rgba(16, 6, 25, 0.99) 100%
+  );
+  border: 1px solid rgba(223, 189, 128, 0.26);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 248, 232, 0.1),
+    0 24px 48px -26px rgba(15, 5, 24, 0.72);
+  transition:
+    border-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.violet-glass-interactive:hover {
+  border-color: rgba(223, 189, 128, 0.65);
+  transform: translateY(-2px);
+}
+
+.lavender-card {
+  background: linear-gradient(180deg, #ffffff 0%, #fbf8f1 100%);
+  border: 1px solid rgba(138, 98, 32, 0.16);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.96),
+    0 18px 40px -24px rgba(25, 16, 34, 0.12);
+  transition:
+    border-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-orchid-gradient {
+  background: linear-gradient(135deg, #f6e8ce 0%, #dfbd80 54%, #c79e59 100%);
+  color: #14061e;
+  border: 1px solid rgba(255, 249, 236, 0.55);
+  box-shadow:
+    0 14px 30px -12px rgba(200, 155, 79, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.68);
+  transition:
+    transform 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-orchid-gradient:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+input[type="range"].luxury-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(223, 189, 128, 0.3), rgba(223, 189, 128, 0.7));
+  outline: none;
+}
+
+input[type="range"].luxury-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #faf3e4 0%, #dfbd80 100%);
+  border: 2px solid #14061e;
+  box-shadow: 0 0 12px rgba(200, 155, 79, 0.65);
+  cursor: pointer;
+}
+
+input[type="range"].luxury-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #faf3e4 0%, #dfbd80 100%);
+  border: 2px solid #14061e;
+  box-shadow: 0 0 12px rgba(200, 155, 79, 0.65);
+  cursor: pointer;
+}
+
+@keyframes marquee-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-right {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.animate-marquee-left {
+  animation: marquee-left 28s linear infinite;
+}
+
+.animate-marquee-right {
+  animation: marquee-right 28s linear infinite;
+}
+
+.animate-projects-marquee {
+  animation: marquee-left 44s linear infinite;
+}
+
+.kinetic-track:hover .animate-marquee-left,
+.kinetic-track:hover .animate-marquee-right,
+.projects-track:hover .animate-projects-marquee {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee-left,
+  .animate-marquee-right,
+  .animate-projects-marquee {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
